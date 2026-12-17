@@ -21,7 +21,8 @@ This repo holds social media content: drafts, ideas and brand notes.
 - Every video script must say what is shown in each shot, and none of the shots may need the owner's face.
 
 ## How to work here
-- For any post, caption, script, thread or content idea, use the **social-media-writer** agent.
+- For ideas, inspiration, trends, design direction or research on similar businesses, use the **content-researcher** agent. It saves reports in `social/research/`.
+- For finished posts, captions, scripts and threads, use the **social-media-writer** agent.
 - Save drafts in `social/drafts/` named `YYYY-MM-DD-<topic>.md`.
 - Never invent statistics, quotes, testimonials or results.
 - Supplements: no medical or miracle claims ("cures", "guaranteed results", "lose 10 kg in a week"). Present products as support for training, food and sleep, not a replacement. No before/after promises.
