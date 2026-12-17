@@ -3,8 +3,8 @@
 This repo holds social media content: drafts, ideas and brand notes.
 
 ## Brand
-- **Brand:** Local business in Prizren — [business name and what it sells/offers]
-- **Audience:** Local people in and around Prizren, plus the Albanian-speaking diaspora who follow the city
+- **Brand:** PROTEINPEAK — supplement shop in Prizren selling proteins, creatine, vitamins and other fitness and healthy-living products
+- **Audience:** Gym-goers, athletes and people starting a healthier lifestyle in and around Prizren, plus Albanian speakers abroad who follow the city
 - **Main platforms:** Instagram, TikTok, Facebook
 - **Goal:** Bring more customers through the door and build a loyal local following
 - **Language:** Albanian. Write every post, caption, hook and hashtag in Albanian, unless asked otherwise.
@@ -19,3 +19,4 @@ This repo holds social media content: drafts, ideas and brand notes.
 - For any post, caption, script, thread or content idea, use the **social-media-writer** agent.
 - Save drafts in `social/drafts/` named `YYYY-MM-DD-<topic>.md`.
 - Never invent statistics, quotes, testimonials or results.
+- Supplements: no medical or miracle claims ("cures", "guaranteed results", "lose 10 kg in a week"). Present products as support for training, food and sleep, not a replacement. No before/after promises.
