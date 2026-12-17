@@ -1,6 +1,7 @@
 # Project
 
 This repo holds social media content: drafts, ideas and brand notes.
+For current status and open to-dos, read `NEXT-STEPS.md`.
 
 ## Brand
 - **Brand:** PROTEINPEAK — supplement shop in Prizren selling proteins, creatine, vitamins and other fitness and healthy-living products
