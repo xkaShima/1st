@@ -15,6 +15,11 @@ This repo holds social media content: drafts, ideas and brand notes.
 - Avoid: pushy sales language, clickbait, more than 2–3 emojis per post.
 - For detailed voice rules and example posts, see `voice.md` (if it exists).
 
+## Filming: faceless only
+- The owner never shows their face on camera. No talking-head, selfie or "face to camera" ideas.
+- Use instead: hands scooping or mixing, product close-ups, shelves in the shop, gym B-roll (lifting, feet, hands on the bar), POV shots, shots from behind, text on screen, voiceover or trending audio.
+- Every video script must say what is shown in each shot, and none of the shots may need the owner's face.
+
 ## How to work here
 - For any post, caption, script, thread or content idea, use the **social-media-writer** agent.
 - Save drafts in `social/drafts/` named `YYYY-MM-DD-<topic>.md`.
